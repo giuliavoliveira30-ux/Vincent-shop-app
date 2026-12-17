@@ -22,22 +22,22 @@
     },
     {
       "active": true,
-      "buttonText": "Ver fones",
+      "buttonText": "Ver celulares",
       "destination": {
         "category": "Tecnologia",
-        "subcategory": "Fones",
+        "subcategory": "Celulares",
         "type": "category"
       },
-      "id": "tecnologia-fones",
+      "id": "tecnologia-celulares",
       "image": {
-        "query": "fone bluetooth",
+        "query": "Samsung Galaxy A27",
         "type": "productSearch"
       },
-      "kicker": "Áudio",
+      "kicker": "Celulares Samsung",
       "order": 2,
-      "subtitle": "Som para acompanhar sua rotina",
+      "subtitle": "Novos, lacrados e com garantia",
       "theme": "nh-s2",
-      "title": "Fones para o seu dia"
+      "title": "Seu próximo celular"
     },
     {
       "active": true,
