@@ -1,0 +1,81 @@
+{
+  "banners": [
+    {
+      "active": true,
+      "buttonText": "Ver calçados",
+      "destination": {
+        "category": "Calçados",
+        "subcategory": "Tênis",
+        "type": "category"
+      },
+      "id": "calcados-tenis",
+      "image": {
+        "category": "Calçados",
+        "subcategory": "Tênis",
+        "type": "category"
+      },
+      "kicker": "Calçados novos",
+      "order": 1,
+      "subtitle": "Opções para o dia a dia",
+      "theme": "nh-s1",
+      "title": "Tênis para o seu ritmo"
+    },
+    {
+      "active": true,
+      "buttonText": "Ver fones",
+      "destination": {
+        "category": "Tecnologia",
+        "subcategory": "Fones",
+        "type": "category"
+      },
+      "id": "tecnologia-fones",
+      "image": {
+        "query": "fone bluetooth",
+        "type": "productSearch"
+      },
+      "kicker": "Áudio",
+      "order": 2,
+      "subtitle": "Som para acompanhar sua rotina",
+      "theme": "nh-s2",
+      "title": "Fones para o seu dia"
+    },
+    {
+      "active": true,
+      "buttonText": "Ver casa",
+      "destination": {
+        "category": "Casa",
+        "subcategory": "Todos",
+        "type": "category"
+      },
+      "id": "casa-pratica",
+      "image": {
+        "category": "Casa",
+        "type": "category"
+      },
+      "kicker": "Para a casa",
+      "order": 3,
+      "subtitle": "Itens úteis para o seu lar",
+      "theme": "nh-s3",
+      "title": "Casa mais prática"
+    },
+    {
+      "active": true,
+      "buttonText": "Copiar cupom",
+      "destination": {
+        "code": "PRIMEIRACOMPRA",
+        "type": "coupon"
+      },
+      "id": "primeira-compra",
+      "image": {
+        "query": "headphone",
+        "type": "productSearch"
+      },
+      "kicker": "Primeira compra",
+      "order": 4,
+      "subtitle": "Use o cupom PRIMEIRACOMPRA",
+      "theme": "nh-s4",
+      "title": "Frete grátis acima de R$ 99"
+    }
+  ],
+  "version": 1
+}
