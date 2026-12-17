@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "calcados",
+      "canonical": "Calçados",
+      "name": "Calçados",
+      "order": 1,
+      "visible": true,
+      "image": {
+        "fallback": "img/headphone.jpg"
+      },
+      "imageKeywords": [
+        "tenis esportivo",
+        "tenis casual",
+        "tenis",
+        "sandalia",
+        "sapatilha",
+        "chinelo"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Tênis",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Sandálias",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Sapatilhas",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Chinelos",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "canonical": "Moda",
+      "name": "Moda",
+      "order": 2,
+      "visible": true,
+      "image": {
+        "fallback": "img/mascara.jpg"
+      },
+      "imageKeywords": [
+        "vestido",
+        "camiseta",
+        "jaqueta",
+        "moletom",
+        "blusa"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Feminino",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Masculino",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Bolsas",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Óculos",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "canonical": "Tecnologia",
+      "name": "Tecnologia",
+      "order": 3,
+      "visible": true,
+      "image": {
+        "fixed": "img/categoria-tecnologia.jpg",
+        "fallback": "img/headphone.jpg"
+      },
+      "imageKeywords": [
+        "galaxy a",
+        "samsung galaxy",
+        "iphone",
+        "smartphone",
+        "redmi",
+        "poco",
+        "realme",
+        "fone",
+        "headphone",
+        "smartwatch",
+        "caixa de som"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Celulares",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Fones",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Áudio",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Relógios",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Computadores",
+          "order": 5,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Acessórios",
+          "order": 6,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "canonical": "Casa",
+      "name": "Casa",
+      "order": 4,
+      "visible": true,
+      "image": {
+        "fixed": "img/categoria-casa.jpg",
+        "fallback": "img/categoria-casa.jpg"
+      },
+      "imageKeywords": [
+        "luminaria",
+        "organizador",
+        "sapateira",
+        "almofada",
+        "toalha de mesa",
+        "espremedor",
+        "umidificador"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Cozinha",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Iluminação",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Organização",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Lavanderia",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Decoração",
+          "order": 5,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Ferramentas",
+          "order": 6,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "beleza-e-saude",
+      "canonical": "Beleza e Saúde",
+      "name": "Beleza e Saúde",
+      "order": 5,
+      "visible": true,
+      "image": {
+        "fixed": "img/categoria-beleza.jpg",
+        "fallback": "img/joelheira.jpg"
+      },
+      "imageKeywords": [
+        "escova secadora",
+        "mascara led",
+        "joelheira",
+        "massageador",
+        "batom"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Cabelo",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Pele",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Corpo",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Saúde",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "joias",
+      "canonical": "Joias",
+      "name": "Joias",
+      "order": 6,
+      "visible": true,
+      "image": {
+        "fallback": "img/mascara.jpg"
+      },
+      "imageKeywords": [
+        "colar ponto de luz",
+        "brinco zirconia",
+        "colar",
+        "brinco",
+        "argola",
+        "pulseira",
+        "semijoia"
+      ],
+      "terms": [
+        "colar ponto de luz"
+      ],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Colares",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Brincos",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Conjuntos",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Pulseiras",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Anéis",
+          "order": 5,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "bebe",
+      "canonical": "Bebê",
+      "name": "Bebê",
+      "order": 7,
+      "visible": true,
+      "image": {
+        "fixed": "img/categoria-bebe.jpg",
+        "fallback": "img/categoria-bebe.jpg"
+      },
+      "imageKeywords": [
+        "manta cueiro",
+        "charutinho",
+        "faixa anti colica",
+        "almofada decorativa infantil",
+        "bebe",
+        "cueiro",
+        "mamadeira"
+      ],
+      "terms": [
+        "cueiro",
+        "charutinho",
+        "faixa anti colica",
+        "almofada decorativa infantil",
+        "almofada decorativa infantil estrela",
+        "almofada decorativa infantil lua",
+        "almofada decorativa infantil nuvem",
+        "manta cueiro",
+        "recem nascido",
+        "enxoval bebe"
+      ],
+      "sourceTerms": [
+        "Bebê"
+      ],
+      "subcategories": [
+        {
+          "name": "Roupas",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Mantas",
+          "order": 2,
+          "visible": true,
+          "terms": [
+            "manta cueiro",
+            "cueiro",
+            "charutinho"
+          ]
+        },
+        {
+          "name": "Cuidados",
+          "order": 3,
+          "visible": true,
+          "terms": [
+            "faixa anti colica",
+            "almofada decorativa infantil",
+            "mamadeira",
+            "chupeta",
+            "fralda"
+          ]
+        },
+        {
+          "name": "Brinquedos",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "infantil",
+      "canonical": "Infantil",
+      "name": "Infantil",
+      "order": 8,
+      "visible": true,
+      "image": {
+        "fixed": "img/categoria-infantil.jpg",
+        "fallback": "img/categoria-infantil.jpg"
+      },
+      "imageKeywords": [
+        "pista de carrinhos",
+        "brinquedo infantil",
+        "brinquedo",
+        "boneca",
+        "infantil"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Roupas",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Calçados",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Brinquedos",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    },
+    {
+      "id": "acessorios",
+      "canonical": "Acessórios",
+      "name": "Acessórios",
+      "order": 9,
+      "visible": true,
+      "image": {
+        "fixed": "img/categoria-acessorios.jpg",
+        "fallback": "img/categoria-acessorios.jpg"
+      },
+      "imageKeywords": [
+        "bolsa",
+        "mochila",
+        "oculos de sol",
+        "oculos"
+      ],
+      "terms": [],
+      "sourceTerms": [],
+      "subcategories": [
+        {
+          "name": "Bolsas",
+          "order": 1,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Óculos",
+          "order": 2,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Mochilas",
+          "order": 3,
+          "visible": true,
+          "terms": []
+        },
+        {
+          "name": "Outros",
+          "order": 4,
+          "visible": true,
+          "terms": []
+        }
+      ]
+    }
+  ]
+}
