@@ -2,6 +2,25 @@
   "banners": [
     {
       "active": true,
+      "buttonText": "Ver camisetas",
+      "destination": {
+        "category": "Moda",
+        "subcategory": "Todos",
+        "type": "category"
+      },
+      "id": "camisetas-personalizadas",
+      "image": {
+        "query": "Camiseta Personalizada",
+        "type": "productSearch"
+      },
+      "kicker": "Novidade",
+      "order": 1,
+      "subtitle": "Mini no peito, arte nas costas ou a sua arte",
+      "theme": "nh-s2",
+      "title": "Camisetas personalizadas"
+    },
+    {
+      "active": true,
       "buttonText": "Ver calçados",
       "destination": {
         "category": "Calçados",
@@ -15,7 +34,7 @@
         "type": "category"
       },
       "kicker": "Calçados novos",
-      "order": 1,
+      "order": 2,
       "subtitle": "Opções para o dia a dia",
       "theme": "nh-s1",
       "title": "Tênis para o seu ritmo"
@@ -34,7 +53,7 @@
         "type": "productSearch"
       },
       "kicker": "Celulares Samsung",
-      "order": 2,
+      "order": 3,
       "subtitle": "Novos, lacrados e com garantia",
       "theme": "nh-s2",
       "title": "Seu próximo celular"
@@ -53,7 +72,7 @@
         "type": "category"
       },
       "kicker": "Para a casa",
-      "order": 3,
+      "order": 4,
       "subtitle": "Itens úteis para o seu lar",
       "theme": "nh-s3",
       "title": "Casa mais prática"
@@ -71,7 +90,7 @@
         "type": "productSearch"
       },
       "kicker": "Primeira compra",
-      "order": 4,
+      "order": 5,
       "subtitle": "Use o cupom PRIMEIRACOMPRA",
       "theme": "nh-s4",
       "title": "Frete grátis acima de R$ 99"
