@@ -54,7 +54,8 @@
       "order": 2,
       "visible": true,
       "image": {
-        "fallback": "img/mascara.jpg"
+        "fixed": "img/categoria-moda.jpg",
+        "fallback": "img/categoria-moda.jpg"
       },
       "imageKeywords": [
         "vestido",
@@ -66,6 +67,14 @@
       "terms": [],
       "sourceTerms": [],
       "subcategories": [
+        {
+          "name": "Camisetas Personalizadas",
+          "order": 0,
+          "visible": true,
+          "terms": [
+            "camiseta personalizada"
+          ]
+        },
         {
           "name": "Feminino",
           "order": 1,
