@@ -2,24 +2,6 @@
   "banners": [
     {
       "active": true,
-      "buttonText": "Copiar cupom",
-      "destination": {
-        "code": "TETE10",
-        "type": "coupon"
-      },
-      "id": "parceria-tete",
-      "image": {
-        "type": "url",
-        "url": "https://app.vincentt.store/banner-tete.jpg"
-      },
-      "kicker": "Parceria nova",
-      "order": 1,
-      "subtitle": "10% OFF com cupom TETE10",
-      "theme": "nh-s4",
-      "title": "Parceria com a Teté"
-    },
-    {
-      "active": true,
       "buttonText": "Ver camisetas",
       "destination": {
         "category": "Moda",
@@ -32,7 +14,7 @@
         "type": "productSearch"
       },
       "kicker": "Novidade",
-      "order": 2,
+      "order": 1,
       "subtitle": "Mini no peito, arte nas costas ou a sua arte",
       "theme": "nh-s2",
       "title": "Camisetas personalizadas"
@@ -52,7 +34,7 @@
         "type": "category"
       },
       "kicker": "Calçados novos",
-      "order": 3,
+      "order": 2,
       "subtitle": "Opções para o dia a dia",
       "theme": "nh-s1",
       "title": "Tênis para o seu ritmo"
@@ -71,7 +53,7 @@
         "type": "productSearch"
       },
       "kicker": "Celulares Samsung",
-      "order": 4,
+      "order": 3,
       "subtitle": "Novos, lacrados e com garantia",
       "theme": "nh-s2",
       "title": "Seu próximo celular"
@@ -90,7 +72,7 @@
         "type": "category"
       },
       "kicker": "Para a casa",
-      "order": 5,
+      "order": 4,
       "subtitle": "Itens úteis para o seu lar",
       "theme": "nh-s3",
       "title": "Casa mais prática"
@@ -108,7 +90,7 @@
         "type": "productSearch"
       },
       "kicker": "Primeira compra",
-      "order": 6,
+      "order": 5,
       "subtitle": "Use o cupom PRIMEIRACOMPRA",
       "theme": "nh-s4",
       "title": "Frete grátis acima de R$ 99"
