@@ -9,8 +9,8 @@
       },
       "id": "parceria-tete",
       "image": {
-        "query": "headphone",
-        "type": "productSearch"
+        "type": "url",
+        "url": "https://app.vincentt.store/banner-tete.jpg"
       },
       "kicker": "Parceria nova",
       "order": 1,
